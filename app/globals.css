@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 193 29% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 193 29% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 193 29% 13%;
+    --primary: 176 42% 26%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 107 37% 90%;
+    --secondary-foreground: 176 42% 26%;
+    --muted: 90 13% 97%;
+    --muted-foreground: 188 7% 45%;
+    --accent: 107 37% 90%;
+    --accent-foreground: 176 42% 26%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 144 11% 91%;
+    --input: 144 11% 91%;
+    --ring: 176 42% 26%;
+    --radius: 0.75rem;
+    color-scheme: light;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+    overflow-x: clip;
+  }
+
+  /* `clip` (not `hidden`) keeps the sticky navbar working. */
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    line-height: 1.5;
+    overflow-x: clip;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  select:focus-visible {
+    outline: 2px solid hsl(var(--primary));
+    outline-offset: 3px;
+  }
+  .footer-dark :focus-visible {
+    outline-color: #fff;
+  }
+}
+
+@layer components {
+  .wrap {
+    width: min(1180px, 100% - 40px);
+    margin-inline: auto;
+  }
+  .section {
+    padding-block: clamp(56px, 8vw, 110px);
+  }
+  .lead {
+    margin-top: 1rem;
+    max-width: 44ch;
+    font-size: 15px;
+    color: hsl(var(--muted-foreground));
+  }
+
+  /* Scroll reveal */
+  .rv {
+    opacity: 0;
+    transform: translateY(34px) scale(0.98);
+    transition:
+      opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+      transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+    transition-delay: calc(var(--d, 0) * 110ms);
+  }
+  .rv.rv-l {
+    transform: translateX(-50px);
+  }
+  .rv.rv-r {
+    transform: translateX(50px);
+  }
+  .rv.in {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Word-by-word heading reveal */
+  .sp .w {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+    padding-bottom: 0.08em;
+  }
+  .sp .w > span {
+    display: inline-block;
+    transform: translateY(110%);
+    transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+    transition-delay: calc(var(--i, 0) * 60ms);
+  }
+  .sp.in .w > span {
+    transform: none;
+  }
+
+  /* Pricing checkmark draw-in (runs when a parent `.rv` gets `.in`) */
+  .draw-in path {
+    stroke-dasharray: 23;
+    stroke-dashoffset: 23;
+    transition: stroke-dashoffset 0.7s ease 0.35s;
+  }
+  .in .draw-in path {
+    stroke-dashoffset: 0;
+  }
+
+  /* Button ripple + effect particles (created from JS) */
+  .rp {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    margin: -10px;
+    border-radius: 9999px;
+    background: currentColor;
+    opacity: 0.3;
+    pointer-events: none;
+    animation: rip 0.7s ease-out forwards;
+  }
+  .coin {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 150;
+    display: grid;
+    width: 34px;
+    height: 34px;
+    margin: -17px;
+    place-items: center;
+    border-radius: 9999px;
+    background: hsl(var(--primary));
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    pointer-events: none;
+    box-shadow: 0 10px 20px -6px rgba(39, 95, 91, 0.6);
+  }
+  .cf {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 150;
+    width: 8px;
+    height: 12px;
+    border-radius: 2px;
+    pointer-events: none;
+  }
+}
+
+@keyframes rip {
+  to {
+    transform: scale(14);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .rv {
+    opacity: 1;
+    transform: none;
+  }
+  .sp .w > span {
+    transform: none;
+  }
+}
