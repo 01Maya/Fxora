@@ -4,6 +4,7 @@ A modern fintech landing page designed to simplify international money transfers
 
 FXORA combines a premium visual experience with intuitive financial UI, making global payments feel effortless, transparent, and accessible.
 
+The website features a clean, minimal interface with a currency conversion widget, exchange rate ticker, payment previews, feature highlights, pricing plans, FAQs, and clear calls to action — creating a seamless and intuitive experience for users managing money globally.
 ### ✨ Features
 
 - Modern fintech landing page
