@@ -8,3 +8,4 @@ FXORA combines a premium visual experience with intuitive financial UI, making g
 
 - Modern fintech landing page
 - Cinematic opening curtain reveal animation
+- Responsive design for desktop, tablet, and mobile
