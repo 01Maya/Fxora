@@ -112,7 +112,7 @@ export function TransferWidget({ className, onQuote }: { className?: string; onQ
         />
       </Field>
 
-      <div className="mt-2.5 grid grid-cols-[1.3fr_1fr] gap-2.5">
+      <div className="mt-2.5 grid grid-cols-1 gap-2.5 sm:grid-cols-[1.3fr_1fr]">
         <div>
           <Lbl>RECIPIENT GETS</Lbl>
           <Field muted className={cn(pop && "animate-popf")}>

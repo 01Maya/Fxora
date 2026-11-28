@@ -61,6 +61,11 @@
     width: min(1180px, 100% - 40px);
     margin-inline: auto;
   }
+  @media (max-width: 480px) {
+    .wrap {
+      width: min(1180px, 100% - 32px);
+    }
+  }
   .section {
     padding-block: clamp(56px, 8vw, 110px);
   }

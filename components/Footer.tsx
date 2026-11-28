@@ -27,7 +27,7 @@ export function Footer() {
   return (
     <footer className="footer-dark mt-[clamp(56px,8vw,100px)] bg-primary pb-6 pt-14 text-white">
       <div className="wrap">
-        <div className="grid grid-cols-2 gap-[30px] lg:grid-cols-[repeat(4,1fr)_1.6fr]">
+        <div className="grid grid-cols-2 gap-x-5 gap-y-8 xs:gap-[30px] lg:grid-cols-[repeat(4,1fr)_1.6fr]">
           {FOOTER_COLUMNS.map((col) => (
             <div key={col.title}>
               <h5 className="mb-4 text-[13px] font-semibold">{col.title}</h5>
@@ -42,7 +42,7 @@ export function Footer() {
           ))}
           <div className="col-span-2 lg:col-span-1">
             <h5 className="mb-4 text-[13px] font-semibold">Follow our newsletter</h5>
-            <form onSubmit={submit} noValidate className="flex rounded-xl bg-white p-[5px]">
+            <form onSubmit={submit} noValidate className="flex min-w-0 rounded-xl bg-white p-[5px]">
               <Input
                 type="email"
                 value={email}
@@ -53,7 +53,7 @@ export function Footer() {
               />
               <button
                 type="submit"
-                className="rounded-lg bg-mint2 px-5 py-[11px] text-xs font-semibold text-primary transition-colors hover:bg-mint"
+                className="shrink-0 rounded-lg bg-mint2 px-3 py-[11px] text-xs font-semibold text-primary transition-colors hover:bg-mint xs:px-5"
               >
                 Submit
               </button>

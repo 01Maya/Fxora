@@ -16,7 +16,7 @@ export function CTA() {
     <section id="cta" className="section pt-0">
       <div className="wrap">
         <Reveal>
-          <div className="relative grid items-center gap-10 overflow-hidden rounded-[22px] bg-mint p-[clamp(30px,5vw,64px)] lg:grid-cols-2">
+          <div className="relative grid items-center gap-8 overflow-hidden rounded-[22px] bg-mint p-5 xs:p-7 sm:p-[clamp(30px,5vw,64px)] lg:grid-cols-2 lg:gap-10">
             <i className="pointer-events-none absolute -right-[60px] -top-[240px] size-[500px] animate-[spin_50s_linear_infinite] rounded-full border border-primary/20" />
 
             <div className="relative">
@@ -34,7 +34,7 @@ export function CTA() {
 
             <div className="relative pb-11">
               <TransferWidget className="mx-auto max-w-[400px] lg:ml-auto lg:mr-0" onQuote={setQuote} />
-              <div className="absolute -left-1.5 bottom-0 z-[3] flex items-center gap-3 rounded-[14px] bg-white px-4 py-[11px] text-sm font-semibold shadow-[0_18px_34px_-16px_rgba(0,0,0,.3)]">
+              <div className="absolute inset-x-0 bottom-0 z-[3] flex items-center gap-2.5 rounded-[14px] bg-white px-3 py-[11px] text-sm font-semibold shadow-[0_18px_34px_-16px_rgba(0,0,0,.3)] sm:-left-1.5 sm:right-auto sm:gap-3 sm:px-4">
                 <Flag code={quote.code.slice(0, 2)} className="size-[26px] text-[9px]" />
                 <span className="grid leading-[1.3]">
                   <b className="text-[13.5px]">Recipient gets</b>

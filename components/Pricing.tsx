@@ -24,7 +24,7 @@ export function Pricing() {
           <p className="lead mx-auto">
             Whether you’re a small business or a large corporation, we have a plan that’s right for you.
           </p>
-          <div role="group" aria-label="Billing period" className="mt-[22px] inline-flex rounded-full border border-line bg-soft p-1">
+          <div role="group" aria-label="Billing period" className="mt-[22px] inline-flex max-w-full rounded-full border border-line bg-soft p-1">
             {[
               { label: "Monthly", y: false },
               { label: "Yearly · save 20%", y: true },
@@ -35,7 +35,7 @@ export function Pricing() {
                 aria-pressed={yearly === o.y}
                 onClick={() => setYearly(o.y)}
                 className={cn(
-                  "rounded-full px-[18px] py-2 text-[12.5px] font-semibold transition-all duration-300",
+                  "rounded-full px-3 py-2 text-[12.5px] font-semibold transition-all duration-300 xs:px-[18px]",
                   yearly === o.y ? "bg-primary text-white" : "text-mut hover:opacity-85",
                 )}
               >

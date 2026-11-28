@@ -6,7 +6,7 @@ import { useInView } from "@/lib/hooks";
 import { cn } from "@/lib/utils";
 
 const SIZES = {
-  h1: "text-[clamp(36px,5.2vw,58px)] font-semibold leading-[1.12] tracking-[-.03em]",
+  h1: "text-[clamp(32px,9vw,58px)] font-semibold leading-[1.12] tracking-[-.03em]",
   h2: "text-[clamp(28px,3.6vw,40px)] font-semibold leading-[1.12] tracking-[-.03em]",
 };
 

@@ -25,7 +25,7 @@ export function SecuritySection() {
     <section id="features" className="section pt-0">
       <div className="wrap">
         <Reveal>
-          <div className="relative grid gap-10 overflow-hidden rounded-[22px] bg-soft p-[clamp(30px,5vw,60px)] lg:grid-cols-[1fr_1.5fr]">
+          <div className="relative grid gap-8 overflow-hidden rounded-[22px] bg-soft p-5 xs:p-7 sm:p-[clamp(30px,5vw,60px)] lg:grid-cols-[1fr_1.5fr]">
             <i className="pointer-events-none absolute -bottom-[230px] -right-[140px] size-[420px] rounded-full border border-primary/10" />
 
             <div className="relative">
