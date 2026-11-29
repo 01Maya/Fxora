@@ -15,3 +15,5 @@ The website features a clean, minimal interface with a currency conversion widge
 - Responsive design for desktop, tablet, and mobile
 - Currency transfer calculator UI
 - Live market rates ticker
+- Multi-currency wallet interface
+- International payment features
