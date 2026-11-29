@@ -13,3 +13,5 @@ The website features a clean, minimal interface with a currency conversion widge
 - Modern fintech landing page
 - Cinematic opening curtain reveal animation
 - Responsive design for desktop, tablet, and mobile
+- Currency transfer calculator UI
+- Live market rates ticker
