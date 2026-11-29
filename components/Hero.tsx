@@ -18,7 +18,7 @@ function Magnetic({ children }: { children: ReactNode }) {
   return (
     <div
       ref={ref}
-      className="inline-block transition-transform duration-200"
+      className="inline-block max-sm:flex-1 transition-transform duration-200"
       onMouseMove={(e) => {
         const el = ref.current;
         if (!el || !enabled()) return;
@@ -66,34 +66,38 @@ export function Hero() {
   }, []);
 
   return (
-    <section id="personal" className="section pt-[clamp(36px,5vw,70px)]">
-      <div className="wrap grid items-center gap-10 lg:grid-cols-[1.05fr_1fr]">
+    <section id="personal" className="section pt-7 sm:pt-[clamp(36px,5vw,70px)]">
+      <div className="wrap grid items-center gap-8 sm:gap-10 lg:grid-cols-[1.05fr_1fr]">
         <div>
           <SectionTag>MODERN MONEY TRANSFERS</SectionTag>
-          <SplitText as="h1" text="We’re making international money transfers simpler for you." />
+          <SplitText
+            as="h1"
+            className="mt-3 text-[36px] leading-[1.08] xs:text-[40px] sm:text-[clamp(44px,7vw,58px)] lg:text-[clamp(44px,4.5vw,58px)]"
+            text="We’re making international money transfers simpler for you."
+          />
           <Reveal delay={3}>
             <p className="lead">
               Enjoy fast, transparent international transfers that let you move money wherever you need it.
             </p>
           </Reveal>
-          <Reveal delay={4} className="mt-7 flex flex-wrap gap-3">
+          <Reveal delay={4} className="mt-6 flex flex-wrap gap-2.5 sm:mt-7 sm:gap-3">
             <Magnetic>
-              <Button asChild className="max-sm:flex-1">
+              <Button asChild className="max-sm:min-h-11 max-sm:w-full">
                 <a href="#cta">Get Started Now</a>
               </Button>
             </Magnetic>
             <Magnetic>
-              <Button variant="outline" asChild>
+              <Button variant="outline" asChild className="max-sm:min-h-11 max-sm:w-full">
                 <a href="#currency">
                   Learn More <ArrowUpRight />
                 </a>
               </Button>
             </Magnetic>
           </Reveal>
-          <Reveal delay={5} className="mt-11 text-[11px] font-medium tracking-[.08em] text-[#8a97b0]">
+          <Reveal delay={5} className="mt-8 text-[10px] font-medium tracking-[.08em] text-[#8a97b0] sm:mt-11 sm:text-[11px]">
             TRUSTED BY CUSTOMERS AROUND THE WORLD
           </Reveal>
-          <Reveal delay={6} className="mt-3.5 flex flex-wrap gap-x-5 gap-y-2.5 text-[15px] font-semibold text-[#6a768e]">
+          <Reveal delay={6} className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-[13px] font-semibold text-[#6a768e] sm:mt-3.5 sm:gap-x-5 sm:text-[15px]">
             {TRUST_CHIPS.map((chip, i) => (
               <span key={chip} className="flex items-center gap-[7px] opacity-85">
                 <b
@@ -107,10 +111,10 @@ export function Hero() {
         </div>
 
         <Reveal from="r" className="mx-auto w-full max-w-[560px] lg:mx-0 lg:max-w-none">
-          <div ref={hv} className="relative min-h-[410px] sm:min-h-[430px] lg:min-h-[440px]">
+          <div ref={hv} className="relative min-h-[390px] sm:min-h-[430px] lg:min-h-[440px]">
             <div
               ref={panel}
-              className="absolute right-0 top-0 h-[320px] w-[86%] overflow-hidden rounded-[26px] bg-mint sm:h-[370px] sm:w-[78%]"
+              className="absolute right-0 top-0 h-[300px] w-[88%] overflow-hidden rounded-[22px] bg-mint sm:h-[370px] sm:w-[78%] sm:rounded-[26px]"
             >
               <Image
                 src="/images/hero.webp"
@@ -121,7 +125,7 @@ export function Hero() {
                 className="animate-kb object-cover object-[62%_22%]"
               />
             </div>
-            <div ref={widget} className="absolute bottom-0 left-0 z-[2] w-[min(380px,92%)]">
+            <div ref={widget} className="absolute bottom-0 left-0 z-[2] w-[min(380px,96%)]">
               <TransferWidget />
             </div>
           </div>
