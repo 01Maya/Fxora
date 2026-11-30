@@ -19,3 +19,4 @@ The website features a clean, minimal interface with a currency conversion widge
 - International payment features
 - Payment approval interface
 - Security and trust section
+- Pricing plans with monthly/yearly toggle
