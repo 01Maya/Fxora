@@ -17,3 +17,5 @@ The website features a clean, minimal interface with a currency conversion widge
 - Live market rates ticker
 - Multi-currency wallet interface
 - International payment features
+- Payment approval interface
+- Security and trust section
