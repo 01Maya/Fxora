@@ -21,3 +21,5 @@ The website features a clean, minimal interface with a currency conversion widge
 - Security and trust section
 - Pricing plans with monthly/yearly toggle
 - Interactive FAQ accordion
+
+---
