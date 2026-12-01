@@ -31,3 +31,4 @@ The website features a clean, minimal interface with a currency conversion widge
 ### 📄 Sections
 
 - **Hero** — Introduces FXORA with a compelling headline and interactive money transfer interface.
+- **Statistics** — Highlights global reach, supported countries, and platform benefits.
