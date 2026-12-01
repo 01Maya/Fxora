@@ -27,3 +27,5 @@ The website features a clean, minimal interface with a currency conversion widge
 - Clean, minimal, and user-friendly interface
 
 ---
+
+### 📄 Sections
