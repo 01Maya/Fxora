@@ -22,6 +22,6 @@ The website features a clean, minimal interface with a currency conversion widge
 - Pricing plans with monthly/yearly toggle
 - Interactive FAQ accordion
 - CTA section and newsletter form
-
+- Smooth scroll animations and section reveals
 
 ---
