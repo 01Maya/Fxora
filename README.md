@@ -23,5 +23,7 @@ The website features a clean, minimal interface with a currency conversion widge
 - Interactive FAQ accordion
 - CTA section and newsletter form
 - Smooth scroll animations and section reveals
+- Subtle hover effects and micro-interactions
+
 
 ---
