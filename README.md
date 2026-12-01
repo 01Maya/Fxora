@@ -24,6 +24,6 @@ The website features a clean, minimal interface with a currency conversion widge
 - CTA section and newsletter form
 - Smooth scroll animations and section reveals
 - Subtle hover effects and micro-interactions
-
+- Clean, minimal, and user-friendly interface
 
 ---
