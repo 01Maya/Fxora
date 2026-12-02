@@ -34,3 +34,4 @@ The website features a clean, minimal interface with a currency conversion widge
 - **Statistics** — Highlights global reach, supported countries, and platform benefits.
 - **Currency Exchange** — Showcases seamless currency conversion and multi-currency support.
 - **Payments** — Demonstrates fast, simple, and transparent international payments.
+- **Security** — Emphasizes secure transactions, privacy, and financial protection.
