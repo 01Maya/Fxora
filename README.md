@@ -35,3 +35,4 @@ The website features a clean, minimal interface with a currency conversion widge
 - **Currency Exchange** — Showcases seamless currency conversion and multi-currency support.
 - **Payments** — Demonstrates fast, simple, and transparent international payments.
 - **Security** — Emphasizes secure transactions, privacy, and financial protection.
+- **Pricing** — Presents flexible plans for personal and business users.
