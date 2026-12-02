@@ -49,3 +49,5 @@ The website features a clean, minimal interface with a currency conversion widge
 - Tailwind CSS
 - Framer Motion
 - Lucide React
+
+---
