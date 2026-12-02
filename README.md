@@ -41,3 +41,7 @@ The website features a clean, minimal interface with a currency conversion widge
 - **Footer** — Includes navigation, essential links, and newsletter subscription.
 
 ---
+
+### 🛠 Tech Stack
+
+- Next.js
