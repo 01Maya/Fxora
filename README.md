@@ -38,3 +38,4 @@ The website features a clean, minimal interface with a currency conversion widge
 - **Pricing** — Presents flexible plans for personal and business users.
 - **FAQ** — Answers common questions about transfers, pricing, and the platform.
 - **CTA** — Encourages users to get started with FXORA.
+- **Footer** — Includes navigation, essential links, and newsletter subscription.
