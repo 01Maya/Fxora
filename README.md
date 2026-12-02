@@ -48,3 +48,4 @@ The website features a clean, minimal interface with a currency conversion widge
 - TypeScript
 - Tailwind CSS
 - Framer Motion
+- Lucide React
