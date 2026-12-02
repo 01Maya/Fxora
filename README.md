@@ -36,3 +36,4 @@ The website features a clean, minimal interface with a currency conversion widge
 - **Payments** — Demonstrates fast, simple, and transparent international payments.
 - **Security** — Emphasizes secure transactions, privacy, and financial protection.
 - **Pricing** — Presents flexible plans for personal and business users.
+- **FAQ** — Answers common questions about transfers, pricing, and the platform.
