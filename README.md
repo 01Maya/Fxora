@@ -46,3 +46,4 @@ The website features a clean, minimal interface with a currency conversion widge
 
 - Next.js
 - TypeScript
+- Framer Motion
