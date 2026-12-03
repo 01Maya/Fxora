@@ -65,3 +65,9 @@ Clone the repository:
 ```bash
 git clone https://github.com/01Maya/FXORA.git
 ```
+
+Navigate to the project directory:
+
+```bash
+cd FXORA
+```
