@@ -59,3 +59,9 @@ The website features a clean, minimal interface with a currency conversion widge
 
 
 ### 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/01Maya/FXORA.git
+```
