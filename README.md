@@ -71,3 +71,9 @@ Navigate to the project directory:
 ```bash
 cd FXORA
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
